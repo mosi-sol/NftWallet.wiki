@@ -12,6 +12,7 @@ _Welcome to the NftWallet wiki!_
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-project-prerequisites
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-financial-benefits-of-the-project
 
+
 ##
 ### Background Article:
 Decentralized financial environment was the main idea of ​​blockchain formation.
@@ -22,6 +23,7 @@ In the defi protocol, by doing one-to-one transactions, we reach the final form 
 
 For example, the opensea platform will ban Iranian users in 2022 after identification them.
 
+
 ##
 ### Article about project idea:
 Everyone - whether artist or collector - does not need to be controlled by centralized projects to have decentralized financial freedom in blockchain.
@@ -30,11 +32,13 @@ As a seller or buyer - NFT - anyone can act according to the basic idea of ​�
 
 An example: Imagine you put a house up for sale as an - NFT - and the buyer buys it. Your document is NFT, and the platform that controls that document can cause problems for both the buyer and even the seller for whatever reason (such as being disconnected from the blockchain, disobeying a manager, or being hacked). what's the solution?
 
+
 ##
 ### Article solution idea:
 With a safewallet you can keep your documents.
 
 The main idea of ​​this open source project is the possibility of making this safewallet for everyone individually and uniquely.
+
 
 ##
 ### Project Roadmap Article:
@@ -44,11 +48,13 @@ The main idea of ​​this open source project is the possibility of making thi
 
 2- Any person can have these facilities without having programming knowledge.
 
+
 ##
 ### Article Project Prerequisites:
 1- Flexible smart contract design
 
 2- Simple and flexible user interface design
+
 
 ##
 ### Article Financial benefits of the project:
