@@ -8,7 +8,7 @@ _Welcome to the NftWallet wiki!_
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#background-article
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-about-project-idea
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-solution-idea
-* https://github.com/mosi-sol/NftWallet/wiki/Light-Papper/_edit#project-roadmap-article
+* https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#project-roadmap-article
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-project-prerequisites
 * https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-financial-benefits-of-the-project
 
