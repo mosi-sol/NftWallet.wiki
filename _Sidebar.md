@@ -9,6 +9,7 @@
 * * [article-project-prerequisites](https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-project-prerequisites)
 * * [article-financial-benefits-of-the-project](https://github.com/mosi-sol/NftWallet/wiki/Light-Papper#article-financial-benefits-of-the-project)
 
-
 ***
+* [source code](https://github.com/mosi-sol/NftWallet) 
+* [hunt product](https://www.producthunt.com/posts/nft-decentralized-safe-wallet) 
 
